@@ -4,7 +4,7 @@ versions = { id = "io.github.ben-manes.versions", version.ref = "versions-plugin
 version-catalog-update = { id = "nl.littlerobots.version-catalog-update", version.ref = "catalog-update-plugin" }
 
 [versions]
-spotless-plugin = "8.11.0"
+spotless-plugin = "8.12.0"
 versions-plugin = "0.67.0"
 catalog-update-plugin = "1.1.2"
 junit-bom = "6.1.3"
